@@ -6,16 +6,16 @@
 
 # Overall Progress
 
-**Problems Solved:** 163
+**Problems Solved:** 165
 
 | Difficulty | Solved |
 | ---------- | -----: |
-| Easy    |      71 |
-| Medium  |      74 |
+| Easy    |      72 |
+| Medium  |      75 |
 | Hard    |      18 |
-| **Total**  |  **163** |
+| **Total**  |  **165** |
 
-**Current Streak:**  65 Day
+**Current Streak:**  66 Day
 
 ---
 
